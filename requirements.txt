@@ -1,0 +1,15 @@
+openai>=1.0.0
+chromadb>=0.5.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+PyPDF2>=3.0.0
+fastapi>=0.104.0
+uvicorn>=0.24.0
+pydantic>=2.0
+orjson>=3.9.0
+tqdm>=4.66.0
+pytest>=7.4.0
+sentence-transformers>=2.2.0
+faiss-cpu>=1.7.4
+pymupdf>=1.23.0
+numpy<2.0
